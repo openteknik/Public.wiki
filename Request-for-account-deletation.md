@@ -1,0 +1,1 @@
+You can delete directly by going into account settings page -> Delete Account menu. The account and data is deleted same time.
